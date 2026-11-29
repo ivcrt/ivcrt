@@ -2,7 +2,7 @@
 
 <h3 align="center">Engineering student in Cognitive Science and AI @ ENSC, Bordeaux INP</h3>
 
-<p align="center">Seeking a 3 to 4-month research internship in machine learning, May to August 2027</p>
+<p align="center">Seeking a 3 to 4-month internship in ML research, May to August 2027</p>
 
 <p align="center">
   <a href="https://www.linkedin.com/in/ivan-carriot"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"></a>
