@@ -21,7 +21,7 @@ French and Russian bilingual, fluent in English, based in Bordeaux.
 | Project | Description |
 |---|---|
 | [rally-JEPA](https://github.com/ivcrt/rally-jepa) | Small JEPA world models trained on BeamNG.tech driving data, compared with pixel reconstruction, a supervised upper bound and simple baselines using linear and MLP probes. |
-| [Promptception](https://github.com/ivcrt/promptception) | Recursive meta-prompting with Claude Haiku and Sonnet (a prompt that writes a prompt, up to 5 levels). The task statement survives, but the model loses track of the level; giving an explicit level counter restores the score from 0.23 to 0.92. |
+| [promptception](https://github.com/ivcrt/promptception) | Recursive meta-prompting with Claude Haiku and Sonnet (a prompt that writes a prompt, up to 5 levels). The task statement survives, but the model loses track of the level; giving an explicit level counter restores the score from 0.23 to 0.92. |
 | [IEM driver classifier](https://github.com/ivcrt/iem-driver-classifier) | 1D CNN recognising the driver technology of an in-ear monitor from its frequency response. Dataset of 1,748 curves, macro-F1 of 0.73 in cross-validation grouped by model. |
 | Game enjoyment modelling | Hack1Robo hackathon, Inria Bordeaux. Pipeline relating players' ratings to the agency signals of a reinforcement learning model (Ridge, grouped cross-validation). |
 
